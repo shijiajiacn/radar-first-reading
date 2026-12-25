@@ -1,0 +1,7 @@
+# Python 3.11 or later. The paper used neurokit2 0.2.13 and PyTorch 2.11.0; release checks ran with
+# Python 3.11.9, numpy 2.4.6, scipy 1.17.1, pandas 3.0.6 and torch 2.15.0.
+numpy>=2.0
+scipy>=1.14
+pandas>=2.2
+torch>=2.4
+neurokit2==0.2.13    # only for prepare/uex.py

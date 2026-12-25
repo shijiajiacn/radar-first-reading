@@ -1,0 +1,7 @@
+__pycache__/
+*.npz
+*.npy
+*.pt
+*.csv
+synthetic/
+models/
